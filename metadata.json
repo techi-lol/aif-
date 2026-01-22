@@ -1,0 +1,7 @@
+{
+  "name": "Trash Talk AI (AI 분리배출 도우미)",
+  "description": "An intelligent waste segregation assistant that analyzes images of trash to provide precise recycling guidelines based on South Korean standards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
